@@ -1,0 +1,18 @@
+## Requirements
+To run and reproduce this analysis, the following are required:
+
+### Software
+- Python 3.8+
+- Jupyter Notebook or any Python IDE (VS Code / PyCharm)
+
+### Python Libraries
+- pandas
+- numpy
+- matplotlib
+- seaborn
+
+### Data
+- sentiment.csv — Fear & Greed Index data
+- trade.csv — Historical trade-level data
+
+Both datasets should be placed inside a `data/` directory.
